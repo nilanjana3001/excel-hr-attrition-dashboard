@@ -64,4 +64,5 @@ Being added stage by stage. Coming soon.
 About me
 
 Nilanjana Acharyya, BCA student, Asansol Girls’ College
-LinkedIn - · GitHub
+LinkedIn -https://www.linkedin.com/in/nilanjana-acharyya-a9b980357?utm_source=share_via&utm_content=profile&utm_medium=member_android ·
+GitHub
